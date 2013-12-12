@@ -1,5 +1,16 @@
-####How to not enter my password multiple time when I backport -v 26 25 24... ?
-sudo apt-get install python-keyring
+#### Can MDK remember my Jira password?
 
-####How to get the entire branch for the patch from MDL-XXXX?
-mdk pull --no-merge XXXX
+Yes, you will need the python package `keyring`.
+
+Using Ubuntu/Debian:
+
+    sudo apt-get install python-keyring
+
+Using MacOS:
+
+    sudo easy_install pip
+    sudo pip install keyring
+
+#### How to checkout a branch from a tracker issue?
+
+    mdk pull --no-merge MDL-12345
