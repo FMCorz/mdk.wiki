@@ -1,1 +1,2 @@
-Welcome to the mdk wiki!
+Welcome to the MDK wiki!
+Check out the [[FAQ]].
