@@ -1,6 +1,6 @@
 == THIS IS A STUB ==
 
-MDK is a great tool for Moodle development. It is used by many Moodle HQ developers and integrators. However what you may not knowm it's how to use it proefficiently. This guide has for goal to describe a development methodology per use case.
+MDK is a great tool for Moodle development. It is used by many Moodle HQ developers and integrators. However what you may not knowm it's how to use it proefficiently. This guide has for goal to describe a usage methodology per use case.
 
 ## Potential users
 
