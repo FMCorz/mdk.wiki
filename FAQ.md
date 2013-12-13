@@ -14,3 +14,8 @@ Using MacOS:
 #### How to checkout a branch from a tracker issue?
 
     mdk pull --no-merge MDL-12345
+
+#### Behat tells me that selenium is not running but it is running!
+Sometimes Firefox/Selenium get automatically updated and Selemium needs to be redownloaded.
+
+    mdk behat --selenium-download
