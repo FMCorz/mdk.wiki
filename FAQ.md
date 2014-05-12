@@ -7,7 +7,7 @@ When a new major version is released, MDK has to be updated to reflect the new _
 
 Also, you will probably need to manually checkout the branch _master_ in all your _master_ instances. As MDK is using the version.php to guess what version you are on, it is possible that your so called _master_ is identified as an older branch, just manually checkout and update the _master_ branch.
 
-#### MDK thinks my stable_<26, 27, master, ...> is not _<26, 27, master, ...>_ ####
+#### MDK thinks my stable_[26, 27, master, ...] is not [26, 27, master, ...] ####
 
 MDK is unaware of the name of your instances and always guesses the version you are using from version.php. To fix the problem simply checkout the stable branch for the version you want.
 
