@@ -14,6 +14,12 @@ MDK is unaware of the name of your instances and always guesses the version you 
     git checkout master
     git checkout MOODLE_27_STABLE
 
+For master, you might need to reset hard to the origin branch.
+
+    mdk update -c
+    git checkout master
+    git reset --hard `mdk config show upstreamRemote`/master
+
 #### Can MDK remember my Jira password?
 
 Yes, you will need the python package `keyring`.
