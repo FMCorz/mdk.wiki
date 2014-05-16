@@ -18,6 +18,7 @@ For master, you might need to reset hard to the origin branch.
 
     mdk update -c
     git checkout master
+    git fetch `mdk config show upstreamRemote`
     git reset --hard `mdk config show upstreamRemote`/master
 
 #### Can MDK remember my Jira password?
