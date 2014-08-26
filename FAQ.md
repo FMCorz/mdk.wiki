@@ -1,6 +1,6 @@
 #### I upgraded MDK and it stopped working
 
-You are probably missing some python packages. You should install the ones listed in ''requirements.txt'' using ''PIP''. Unfortunately some packages require additional Ubuntu packages.
+You are probably missing some python packages. You should install the ones listed in _requirements.txt_ using _PIP_. Unfortunately some packages require additional Ubuntu packages.
 
     sudo apt-get install python-dev libpq-dev libmysqlclient-dev 
     sudo pip install -r /opt/moodle-sdk/requirements.txt
