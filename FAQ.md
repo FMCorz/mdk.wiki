@@ -1,3 +1,10 @@
+#### I upgraded MDK and it stopped working
+
+You are probably missing some requirements. You should install the packages listed in ''requirements.txt'' using ''PIP''. But some packages are sometimes required on Ubuntu.
+
+    sudo apt-get install libpq-dev libmysqlclient-dev
+    sudo pip install -r /opt/moodle-sdk/requirements.txt
+
 #### A new Moodle version was released, what should I do? ####
 
 When a new major version is released, MDK has to be updated to reflect the new _master_ version. Usually a new MDK release would come close to a Moodle release. If you cannot wait, here is how to set _master_ to Moodle 2.8:
