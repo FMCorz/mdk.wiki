@@ -54,3 +54,7 @@ It might have happened because your Firefox was automatically updated, which oft
 #### How to upgrade all the instances, except one
 
 Add a file called `.noupgrade` in the wwwroot of your Moodle instance. Now, when running `mdk upgrade --all` this instance will be skipped.
+
+#### MDK has issues connecting to PostreSQL
+
+Usually the reason is that you do not have a database associated with the user that attempts to connect to PostgreSQL. MDK will not write anything in this database, it is just required for the connection to work.
