@@ -13,7 +13,7 @@ When a new major version is released, MDK has to be updated to reflect the new _
 
     mdk doctor --branch
 
-Add `--fix` to checkout the right branches if they are incorrect
+Add `--fix` to checkout the right branches if they are incorrect.
 
 ##### Update your instances
 
