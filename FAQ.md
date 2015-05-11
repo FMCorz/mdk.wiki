@@ -17,7 +17,7 @@ Add `--fix` to checkout the right branches if they are incorrect.
 
 ##### Update your instances
 
-    mdk update -upgrade --all
+    mdk update --upgrade --all
 
 ##### Update the masterBranch value
 
