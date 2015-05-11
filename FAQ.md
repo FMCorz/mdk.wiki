@@ -9,17 +9,17 @@ You are probably missing some python packages. You should install the ones liste
 
 When a new major version is released, MDK has to be updated to reflect the new _master_ version. Usually a new MDK release would come close to a Moodle release. If you cannot wait, here is how to set _master_ to Moodle 2.8:
 
-### Switch to the master branches
+##### Switch to the master branches
 
     mdk doctor --branch
 
 Add `--fix` to checkout the right branches if they are incorrect
 
-### Update your instances
+##### Update your instances
 
     mdk update -upgrade --all
 
-### Update the masterBranch value
+##### Update the masterBranch value
 
     mdk config set masterBranch <newMasterNumber>
     mdk config set masterBranch 28
