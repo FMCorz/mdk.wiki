@@ -1,3 +1,10 @@
+#### How to use an empty password for MySQL/MariaDB?
+
+You can not set an empty password during the initialisation (`mdk init`), however you can use the following once MDK is initialised:
+
+    mdk config set db.mysqli.password ''
+    mdk config set db.mariadb.password ''
+
 #### I upgraded MDK and it stopped working
 
 You are probably missing some python packages. You should install the ones listed in _requirements.txt_ using _PIP_. Unfortunately some packages require additional Ubuntu packages.
