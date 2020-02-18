@@ -1,26 +1,50 @@
 #### How to use an empty password for MySQL/MariaDB?
 
-You can not set an empty password during the initialisation (`mdk init`), however you can use the following once MDK is initialised:
+You can not set an empty password during the initialisation (`mdk init`). However, you can use the following once MDK is initialised:
 
     mdk config set db.mysqli.password ''
     mdk config set db.mariadb.password ''
 
 #### I upgraded MDK and it stopped working
 
-You are probably missing some python packages. You should install the ones listed in _requirements.txt_ using _PIP_. Unfortunately some packages require additional Ubuntu packages.
+You are probably missing some python packages. You should install the ones listed in _requirements.txt_ using _PIP_. Unfortunately, some packages require additional Ubuntu packages.
 
     sudo apt-get install python-dev libpq-dev libmysqlclient-dev 
     sudo pip install -r /opt/moodle-sdk/requirements.txt
 
+#### I upgraded MDK from 1.x.x to 2.x.x and it stopped working
+
+MDK is probably still running as a Python2 program. A quick fix to this would be to uninstall both MDK and `pip` and reinstall them using Python3.
+
+    # If MDK is installed locally for the user.
+    pip uninstall moodle-sdk
+
+    # Or, if MDK is installed system-wide.
+    sudo pip uninstall moodle-sdk
+
+    # Uninstall pip.
+    sudo pip uninstall pip
+
+    # Download the latest get-pip.py.
+    curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+
+    # Install pip using Python3. E.g. your Python3 executable is python3:
+    sudo python3 get-pip.py
+
+    # Install MDK as usual.
+    pip install --user moodle-sdk
+    # Or...
+    sudo pip install moodle-sdk
+
 #### A new Moodle version was released, what should I do? ####
 
-When a new major version is released, MDK has to be updated to reflect the new _master_ version. Usually a new MDK release would come close to a Moodle release. If you cannot wait, here is how to set _master_ to Moodle 2.8:
+When a new major version is released, MDK has to be updated to reflect the new _master_ version. Usually, a new MDK release would come close to a Moodle release. If you cannot wait, here is how to set _master_ to Moodle 2.8:
 
 ##### Switch to the master branches
 
     mdk doctor --branch
 
-Add `--fix` to checkout the right branches if they are incorrect.
+Add `--fix` to check out the right branches if they are incorrect.
 
 ##### Update your instances
 
@@ -34,7 +58,7 @@ Add `--fix` to checkout the right branches if they are incorrect.
 
 #### MDK thinks my stable_[26, 27, master, ...] is not [26, 27, master, ...] ####
 
-MDK is unaware of the name of your instances and always guesses the version you are using from version.php. To fix the problem simply checkout the stable branch for the version you want.
+MDK is unaware of the name of your instances and always guesses the version you are using from version.php. To fix the problem simply check out the stable branch for the version you want.
 
     git checkout master
     git checkout MOODLE_27_STABLE
@@ -75,4 +99,4 @@ Add a file called `.noupgrade` in the wwwroot of your Moodle instance. Now, when
 
 #### MDK has issues connecting to PostreSQL
 
-Usually the reason is that you do not have a database associated with the user that attempts to connect to PostgreSQL. MDK will not write anything in this database, it is just required for the connection to work.
+Usually, the reason is that you do not have a database associated with the user that attempts to connect to PostgreSQL. MDK will not write anything in this database, it is just required for the connection to work.
