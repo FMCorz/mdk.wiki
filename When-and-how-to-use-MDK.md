@@ -4,13 +4,13 @@ MDK is a great tool for Moodle development. It is used by many Moodle HQ develop
 
 ## Potential users
 
-I an a potential Moodle user
+I am a potential Moodle user
 
 I am a contributor developer
 
 I am a contributor QA tester
 
-I anm a HQ developer
+I am a HQ developer
 
 I am a HQ integrator
 
