@@ -83,14 +83,6 @@ mdk run enrol
 
 1. Runs the script `enrol` which enrols, in all courses, the users starting with an `s` as students, a `t` as teachers and `m` as managers
 
-### Compile LESS
-
-```
-mdk css --compile
-```
-
-1. Compiles the .less files of theme/bootstrapbase
-
 ### Testing a patch from the tracker
 
 ```
@@ -112,9 +104,8 @@ mdk phpunit --run
 ### Run the Behat tests
 
 ```
-mdk behat --run --disable
+mdk behat --run
 ```
 
 1. `behat` sets up various settings and installs Behat from `composer`
 2. `--run` will run the entire test suite
-3. `--disable` will disable Behat after running the tests (no longer required from 2.7)
